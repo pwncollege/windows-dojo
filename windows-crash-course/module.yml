@@ -47,6 +47,7 @@ resources:
         - Launch the challenge and enter the normal linux environment.
         - Use the `windows` command in the linux environment to `start`, `stop`, or `connect` to a Windows virtual machine.  The VM may take a few moments to start.
         - The Windows desktop gui is accessible over the web at [https://pwn.college/desktop-win](https://pwn.college/desktop-win).
+        - To login to the `Hacker` account, you'll need to press `ctrl+alt+delete`. To do so without your OS opening up some sort of logout menu, click on `Hide/Show the control bar` (the noVNC tab), click on the first icon from the top (the one that looks like caps lock), and click on the `Ctrl` and `Alt` Toggles. Then you can just press `delete`, and it will go past the login page.
 
       Other details:
         - Starting the VM from a practice environment will grant you administrator privileges on the windows machine.  You may need to "log out" and "log in" again before the windows environment acknowledges this.
