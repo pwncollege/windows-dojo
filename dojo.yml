@@ -1,6 +1,16 @@
 id: windows-warzone
 name: "Windows Warzone"
 type: public
+interfaces:
+- name: Terminal
+  port: 7681
+- name: Code
+  port: 8080
+- name: Desktop
+  port: 6080
+- name: Desktop-Windows
+  port: 6082
+- name: SSH
 award:
   emoji: 🪟
 modules:
